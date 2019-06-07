@@ -19,11 +19,6 @@ A button will also be added to the toolbar which will launch the latest browser 
 
 Note that launched browsers will stop working if you change the address or port that ZAP is listening on.
 
-## Plug-n-Hack ##
-
-If you have the Plug-n-Hack add-on installed then you will see a button for configuring Firefox with Plug-n-Hack.
-This automatically configures Firefox to proxy via ZAP and will import and trust the ZAP Root CA.
-
 ## See also ##
 
 <table> 
